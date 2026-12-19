@@ -1,0 +1,73 @@
+[
+  {
+    "org": {
+      "ko": "시큐와우 SECUWOW",
+      "en": "SECUWOW",
+      "ja": "SECUWOW（シキュワウ）"
+    },
+    "role": {
+      "ko": "기술보안 컨설팅 인턴 (입사 예정 · 6개월 과정)",
+      "en": "Technical Security Consulting Intern (Incoming · 6-Month)",
+      "ja": "技術セキュリティコンサルティング インターン（参加予定・6か月）"
+    },
+    "date": {
+      "ko": "2026.12 합격",
+      "en": "Accepted Dec 2026",
+      "ja": "2026年12月 合格"
+    },
+    "tags": [
+      "security",
+      "vuln-analysis",
+      "consulting"
+    ],
+    "file": "secuwow-intern.md"
+  },
+  {
+    "org": {
+      "ko": "독립 보안 실습 및 개발",
+      "en": "Independent Security Lab & Tooling",
+      "ja": "個人セキュリティ検証・開発"
+    },
+    "role": {
+      "ko": "Security Lab & Tooling",
+      "en": "Security Lab & Tooling",
+      "ja": "Security Lab & Tooling"
+    },
+    "date": {
+      "ko": "2026 - Present",
+      "en": "2026 - Present",
+      "ja": "2026 - Present"
+    },
+    "tags": [
+      "security",
+      "pentest",
+      "web-security",
+      "reversing",
+      "sec-dev",
+      "infra"
+    ],
+    "file": "independent-lab.md"
+  },
+  {
+    "org": {
+      "ko": "대한민국 육군",
+      "en": "Republic of Korea Army",
+      "ja": "大韓民国陸軍"
+    },
+    "role": {
+      "ko": "통신병",
+      "en": "Signalman (Communications Soldier)",
+      "ja": "通信兵"
+    },
+    "date": {
+      "ko": "복무 완료",
+      "en": "Completed Service",
+      "ja": "兵役満了"
+    },
+    "tags": [
+      "network",
+      "infra"
+    ],
+    "file": "rok-army.md"
+  }
+]

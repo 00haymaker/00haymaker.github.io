@@ -80,3 +80,56 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Markdown inside Project Detail Modal */
+.modal-md {
+  margin: 0 0 18px;
+  font-size: 0.94rem;
+  line-height: 1.72;
+  color: var(--text-secondary);
+}
+
+.modal-md > :first-child {
+  margin-top: 0;
+}
+
+.modal-md h3 {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 14px 0 8px;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #cbd9f5;
+}
+
+.modal-md h3::before {
+  content: '</>';
+  color: var(--accent-ice);
+}
+
+.modal-md ul {
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.modal-md ul li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.modal-md ul li::before {
+  content: '◦';
+  position: absolute;
+  left: 2px;
+  top: 0;
+  color: var(--accent-ice);
+  font-weight: 700;
+}

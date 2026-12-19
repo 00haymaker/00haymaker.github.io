@@ -1,0 +1,57 @@
+{
+  "schools": [
+    {
+      "school": {
+        "ko": "중앙대학교 (Chung-Ang University)",
+        "en": "Chung-Ang University (CAU)",
+        "ja": "中央大学校（韓国・CAU）"
+      },
+      "major": {
+        "ko": "소프트웨어학부 (21학번)",
+        "en": "Department of Software (Class of '21)",
+        "ja": "ソフトウェア学部（21年度入学）"
+      },
+      "date": {
+        "ko": "2028.02 졸업 예정",
+        "en": "Expected Graduation: Feb 2028",
+        "ja": "2028年2月 卒業予定"
+      }
+    },
+    {
+      "school": {
+        "ko": "해외 고등학교 졸업",
+        "en": "High School Diploma (Overseas)",
+        "ja": "海外高校卒業"
+      },
+      "major": {
+        "ko": "싱가포르",
+        "en": "Singapore",
+        "ja": "シンガポール"
+      },
+      "date": {
+        "ko": "",
+        "en": "",
+        "ja": ""
+      }
+    }
+  ],
+  "certificationsTitle": {
+    "ko": "자격 & 어학",
+    "en": "Certifications & Languages",
+    "ja": "資格・語学"
+  },
+  "certifications": {
+    "ko": [
+      "TOEIC 865",
+      "정보보안기사 · 정보처리기사 1차 준비 중 (2027)"
+    ],
+    "en": [
+      "TOEIC 865",
+      "Engineer Information Security & Information Processing (Written exam prep, 2027)"
+    ],
+    "ja": [
+      "TOEIC 865",
+      "情報セキュリティ技師・情報処理技師 1次試験準備中（2027）"
+    ]
+  }
+}

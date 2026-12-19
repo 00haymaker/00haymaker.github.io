@@ -1,0 +1,102 @@
+{
+  "langName": {
+    "ko": "한국어",
+    "en": "영어",
+    "ja": "일본어"
+  },
+  "meta": {
+    "title": "00haymaker · Security Portfolio & Blog",
+    "description": "고명진 (00haymaker)의 보안 포트폴리오, 프로젝트 아카이브 및 기술 블로그"
+  },
+  "nav": {
+    "brandAria": "00haymaker 홈으로 이동",
+    "mainAria": "주요 메뉴",
+    "mobileAria": "모바일 메뉴",
+    "langAria": "언어 선택",
+    "menuOpenAria": "메뉴 열기",
+    "home": "홈",
+    "projects": "프로젝트/레포지토리",
+    "blog": "블로그"
+  },
+  "common": {
+    "all": "전체",
+    "close": "닫기",
+    "confirm": "확인",
+    "copyCode": "Copy",
+    "backToTopAria": "맨 위로 이동",
+    "fallbackNotice": "번역 준비 중 · {lang} 원문 표시",
+    "loadErrorHtml": "<code>{path}</code> 파일을 불러오지 못했습니다. GitHub Pages 또는 로컬 서버(Live Preview / Live Server) 환경에서 실행해 주세요.",
+    "mdLoadError": "> 마크다운 파일을 불러오지 못했습니다: `{path}`"
+  },
+  "toast": {
+    "copied": "복사되었습니다",
+    "codeCopied": "코드가 복사되었습니다",
+    "copyFailed": "복사에 실패했습니다"
+  },
+  "home": {
+    "sectionAria": "홈 포트폴리오",
+    "sidebarAria": "학력 및 관심 분야",
+    "profileLoading": "프로필을 불러오는 중...",
+    "experienceEyebrow": "EXPERIENCE",
+    "activitiesEyebrow": "ACTIVITIES & TRAINING",
+    "educationEyebrow": "EDUCATION",
+    "focusEyebrow": "FOCUS AREAS",
+    "focusHint": "태그를 선택하면 관련 경력·활동이 푸른 아우라로 강조됩니다.",
+    "focusGroupAria": "관심 분야 태그 필터",
+    "focusReset": "초기화",
+    "focusEmptyHtml": "경력·활동 JSON의 <code>tags</code>에서 자동 수집됩니다.",
+    "focusStatus": "선택됨: {tags} · 강조됨: 경력 {exp} · 활동 {act}",
+    "expEmptyHtml": "등록된 경력 항목이 없습니다. <code>home/experience.json</code>을 확인해 주세요.",
+    "actEmptyHtml": "등록된 활동 항목이 없습니다. <code>home/activities.json</code>을 확인해 주세요."
+  },
+  "projects": {
+    "sectionAria": "프로젝트 및 레포지토리",
+    "eyebrow": "PROJECTS & REPOSITORIES",
+    "title": "프로젝트 아카이브",
+    "descHtml": "<code>projects/projects.json</code>과 언어별 <code>.md</code> 파일로 관리하는 프로젝트 목록입니다. 카드를 클릭하면 상세 내용을 볼 수 있습니다.",
+    "githubProfile": "GitHub 프로필 ↗",
+    "filterAria": "프로젝트 카테고리",
+    "searchPlaceholder": "프로젝트·스택 검색...",
+    "searchAria": "프로젝트 검색",
+    "empty": "조건에 맞는 프로젝트가 없습니다.",
+    "detailHint": "상세 →",
+    "detailAria": "{title} 상세 보기",
+    "loadingDetail": "상세 내용을 불러오는 중...",
+    "viewGithub": "GitHub 보기 ↗",
+    "loadErrorHtml": "<code>projects/projects.json</code> 파일을 불러오지 못했습니다. GitHub Pages 또는 로컬 서버(Live Preview / Live Server) 환경에서 실행해 주세요."
+  },
+  "blog": {
+    "sectionAria": "기술 블로그",
+    "eyebrow": "TECH BLOG · MARKDOWN LOADER",
+    "title": "보안 분석 & 기술 로그",
+    "descHtml": "Jekyll 없이 <code>posts/posts.json</code>과 언어별 <code>.md</code> 파일을 직접 불러와 렌더링합니다.",
+    "guideBtn": "콘텐츠 관리 방법",
+    "previewBtn": ".md 미리보기 테스트",
+    "loading": "로딩 중...",
+    "connected": "posts/posts.json 연동됨 · 총 {count}편",
+    "loadFailedBadge": "posts/posts.json 로드 실패 · 서버 환경 필요",
+    "filterAria": "블로그 카테고리",
+    "searchPlaceholder": "제목·태그 검색...",
+    "searchAria": "블로그 글 검색",
+    "empty": "조건에 맞는 글이 없습니다.",
+    "loadErrorHtml": "<code>posts/posts.json</code> 파일을 불러오지 못했습니다. GitHub Pages 또는 로컬 서버(Live Preview / Live Server) 환경에서 실행하거나, 우측 상단의 <strong>.md 미리보기 테스트</strong> 버튼을 이용해 주세요.",
+    "backToList": "← 목록으로 돌아가기",
+    "tocAria": "목차",
+    "tocHeading": "CONTENTS",
+    "tocEmpty": "소제목이 없습니다.",
+    "localPreviewCategory": "로컬 미리보기",
+    "mdNotFoundTitle": "마크다운 파일을 불러오지 못했습니다.",
+    "mdNotFoundHint": "`{path}` 경로를 확인해 주세요."
+  },
+  "guide": {
+    "eyebrow": "STATIC I18N GUIDE",
+    "title": "다국어 JSON + .md 콘텐츠 관리 방법",
+    "introHtml": "홈 · 프로젝트 · 블로그 모두 <code>ko/</code>, <code>en/</code>, <code>ja/</code> 폴더에 <code>.md</code> 파일을 두고, 각 목록 <code>.json</code>에 항목을 추가하면 반영됩니다. 번역이 없는 항목은 자동으로 <code>ko → en → ja</code> 순으로 원문을 보여 줍니다.",
+    "treeLabel": "폴더 구조",
+    "exampleLabel": "posts/posts.json 추가 예시",
+    "note": "* GitHub Pages 배포 환경 및 VS Code Live Preview / Live Server에서 정상 동작합니다."
+  },
+  "footer": {
+    "note": "Pure static HTML / CSS / Vanilla JS"
+  }
+}

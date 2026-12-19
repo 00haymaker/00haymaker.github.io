@@ -1,41 +1,119 @@
 [
   {
     "slug": "docker-pentest-lab-setup",
-    "title": "[샘플] Docker와 Raspberry Pi 5로 로컬 취약점 실습 환경 설계하기",
+    "title": {
+      "ko": "[샘플] Docker와 Raspberry Pi 5로 로컬 취약점 실습 환경 설계하기",
+      "en": "[Sample] Designing an Isolated Local Vulnerability Lab with Docker & Raspberry Pi 5",
+      "ja": "[サンプル] Docker と Raspberry Pi 5 によるローカル検証ラボの設計"
+    },
     "date": "2026-12-18",
-    "category": "실습·트러블슈팅",
-    "tags": [
-      "Docker",
-      "Kali Linux",
-      "실습 환경"
-    ],
-    "excerpt": "외부 영향 없이 안전하게 웹·인프라 취약점을 재현하고 패치 전후 차이를 비교하기 위한 로컬 격리 랩 구성 기록입니다.",
+    "categoryKey": "lab-troubleshooting",
+    "category": {
+      "ko": "실습·트러블슈팅",
+      "en": "Lab & Troubleshooting",
+      "ja": "検証・トラブル対応"
+    },
+    "tags": {
+      "ko": [
+        "Docker",
+        "Kali Linux",
+        "실습 환경"
+      ],
+      "en": [
+        "Docker",
+        "Kali Linux",
+        "Lab Setup"
+      ],
+      "ja": [
+        "Docker",
+        "Kali Linux",
+        "検証環境"
+      ]
+    },
+    "excerpt": {
+      "ko": "외부 영향 없이 안전하게 웹·인프라 취약점을 재현하고 패치 전후 차이를 비교하기 위한 로컬 격리 랩 구성 기록입니다.",
+      "en": "Notes on setting up an isolated local lab to safely reproduce web and infrastructure flaws and compare pre/post-patch behavior.",
+      "ja": "外部に影響を与えず安全にWeb・インフラの脆弱性を再現し、パッチ適用前後を比較するためのローカル隔離ラボ構成記録です。"
+    },
     "file": "docker-pentest-lab-setup.md"
   },
   {
     "slug": "cve-analysis-template",
-    "title": "[샘플] 보안 이슈(CVE) 분석 글 템플릿: 성립 조건부터 패치 검증까지",
+    "title": {
+      "ko": "[샘플] 보안 이슈(CVE) 분석 글 템플릿: 성립 조건부터 패치 검증까지",
+      "en": "[Sample] CVE / Security Issue Analysis Template: From Preconditions to Patch Verification",
+      "ja": "[サンプル] 脆弱性（CVE）分析テンプレート：成立条件からパッチ検証まで"
+    },
     "date": "2026-12-12",
-    "category": "CVE / Issue",
-    "tags": [
-      "CVE",
-      "취약점 분석",
-      "문서화"
-    ],
-    "excerpt": "단순 뉴스 요약을 넘어 성립 조건, 실제 위험도, 격리 환경 재현, 대응 우선순위를 정리하기 위한 분석 글 구조입니다.",
+    "categoryKey": "cve-issue",
+    "category": {
+      "ko": "CVE / Issue",
+      "en": "CVE / Issue",
+      "ja": "CVE / 脆弱性"
+    },
+    "tags": {
+      "ko": [
+        "CVE",
+        "취약점 분석",
+        "문서화"
+      ],
+      "en": [
+        "CVE",
+        "Vulnerability Analysis",
+        "Documentation"
+      ],
+      "ja": [
+        "CVE",
+        "脆弱性分析",
+        "ドキュメント化"
+      ]
+    },
+    "excerpt": {
+      "ko": "단순 뉴스 요약을 넘어 성립 조건, 실제 위험도, 격리 환경 재현, 대응 우선순위를 정리하기 위한 분석 글 구조입니다.",
+      "en": "A structured write-up template covering preconditions, practical risk, isolated reproduction, and remediation priority.",
+      "ja": "単なるニュース要約ではなく、成立条件・実リスク・隔離環境での再現・対応優先度を整理するための分析記事テンプレートです。"
+    },
     "file": "cve-analysis-template.md"
   },
   {
     "slug": "static-blog-posts-json",
-    "title": "[샘플] Jekyll 없이 순수 HTML·CSS·JS와 posts.json으로 글 올리기",
+    "title": {
+      "ko": "[샘플] Jekyll 없이 다국어 정적 사이트(JSON + ko/en/ja .md) 운영하기",
+      "en": "[Sample] Running a Multilingual Static Site (JSON + ko/en/ja .md) Without Jekyll",
+      "ja": "[サンプル] Jekyll なしで多言語静的サイト（JSON + ko/en/ja .md）を運用する"
+    },
     "date": "2026-12-05",
-    "category": "개발 로그",
-    "tags": [
-      "HTML",
-      "JavaScript",
-      "GitHub Pages"
-    ],
-    "excerpt": "정적 사이트에서 마크다운 파일을 자동으로 불러와 목차(TOC)와 코드 복사 버튼까지 지원하는 구조를 설명합니다.",
+    "categoryKey": "dev-log",
+    "category": {
+      "ko": "개발 로그",
+      "en": "Dev Log",
+      "ja": "開発ログ"
+    },
+    "tags": {
+      "ko": [
+        "HTML",
+        "JavaScript",
+        "i18n",
+        "GitHub Pages"
+      ],
+      "en": [
+        "HTML",
+        "JavaScript",
+        "i18n",
+        "GitHub Pages"
+      ],
+      "ja": [
+        "HTML",
+        "JavaScript",
+        "i18n",
+        "GitHub Pages"
+      ]
+    },
+    "excerpt": {
+      "ko": "순수 HTML·CSS·JS 구조에서 언어별 폴더(ko/en/ja)와 JSON 인덱스로 다국어 전환·미번역 대체 표시를 구현하는 흐름을 정리했습니다.",
+      "en": "How this pure HTML/CSS/JS site handles language folders (ko/en/ja), JSON indexes, and untranslated fallbacks.",
+      "ja": "素の HTML・CSS・JS 構成で言語別フォルダ（ko/en/ja）と JSON インデックスを使い、多言語切り替えと未翻訳フォールバックを実現する仕組みです。"
+    },
     "file": "static-blog-posts-json.md"
   }
 ]

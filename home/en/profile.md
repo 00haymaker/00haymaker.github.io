@@ -1,0 +1,1 @@
+Aspiring security engineer focused on understanding vulnerability root causes alongside real system and network architecture, bridging security assessments with practical automation tooling. Preparing to join a 6-month technical security consulting internship while sharpening hands-on skills through local Docker and Raspberry Pi labs and structured technical write-ups.

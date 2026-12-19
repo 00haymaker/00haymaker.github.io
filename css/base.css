@@ -4,7 +4,7 @@
 :root {
   --bg-void: #050814;
   --bg-deep: #091024;
-  --surface-card: rgba(11, 18, 38, 0.74);
+  --surface-card: #0a1125;
   --surface-card-strong: rgba(13, 21, 44, 0.88);
   --surface-elevated: rgba(18, 29, 58, 0.78);
 
@@ -54,7 +54,6 @@ body {
     radial-gradient(ellipse 65% 45% at 86% 18%, rgba(37, 99, 235, 0.16), transparent 60%),
     radial-gradient(ellipse 70% 55% at 50% 95%, rgba(23, 37, 84, 0.32), transparent 65%),
     linear-gradient(180deg, var(--bg-void) 0%, var(--bg-deep) 52%, var(--bg-void) 100%);
-  background-attachment: fixed;
   color: var(--text-primary);
   line-height: 1.65;
   overflow-x: hidden;
@@ -258,8 +257,6 @@ main.container {
 /* Glass Card Primitive */
 .glass-card {
   background: var(--surface-card);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
   box-shadow: 0 12px 34px rgba(0, 0, 0, 0.28);
@@ -619,4 +616,114 @@ main.container {
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .view-panel { animation: none; }
+}
+
+/* Data loading / fetch error notice */
+.data-loading {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.data-error {
+  margin: 0;
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(248, 113, 113, 0.34);
+  background: rgba(127, 29, 29, 0.18);
+  color: #fecaca;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.data-error code {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  color: #fde68a;
+}
+
+
+/* Japanese font stack (Noto Sans JP is loaded dynamically only when JA is active) */
+html[lang="ja"] {
+  font-family: 'Noto Sans JP', 'Pretendard', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+}
+
+/* Header right cluster + Language Switcher (KO / EN / JA) */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: var(--radius-pill);
+  background: rgba(11, 18, 38, 0.85);
+  border: 1px solid var(--border-subtle);
+}
+
+.lang-btn {
+  padding: 4px 9px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  transition: color 160ms ease, background 160ms ease, box-shadow 160ms ease;
+}
+
+.lang-btn:hover {
+  color: var(--text-primary);
+}
+
+.lang-btn.is-active {
+  color: #e0f2fe;
+  background: rgba(56, 189, 248, 0.22);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.24);
+}
+
+/* Subtle untranslated fallback notice badge */
+.lang-fallback-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 12px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #fde68a;
+  background: rgba(146, 64, 14, 0.22);
+  border: 1px solid rgba(251, 191, 36, 0.32);
+}
+
+.lang-fallback-badge::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #fbbf24;
+  flex-shrink: 0;
+}
+
+@media (max-width: 440px) {
+  .header-inner {
+    padding: 0 14px;
+    gap: 8px;
+  }
+
+  .header-right {
+    gap: 6px;
+  }
+
+  .lang-btn {
+    padding: 4px 7px;
+    font-size: 0.68rem;
+  }
 }

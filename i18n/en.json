@@ -1,0 +1,102 @@
+{
+  "langName": {
+    "ko": "Korean",
+    "en": "English",
+    "ja": "Japanese"
+  },
+  "meta": {
+    "title": "00haymaker · Security Portfolio & Blog",
+    "description": "Security portfolio, project archive, and technical notes by Myeongjin Go (00haymaker)."
+  },
+  "nav": {
+    "brandAria": "Go to 00haymaker home",
+    "mainAria": "Main navigation",
+    "mobileAria": "Mobile navigation",
+    "langAria": "Select language",
+    "menuOpenAria": "Open menu",
+    "home": "Home",
+    "projects": "Projects / Repos",
+    "blog": "Blog"
+  },
+  "common": {
+    "all": "All",
+    "close": "Close",
+    "confirm": "OK",
+    "copyCode": "Copy",
+    "backToTopAria": "Back to top",
+    "fallbackNotice": "Translation pending · Showing {lang} original",
+    "loadErrorHtml": "Failed to load <code>{path}</code>. Please run on GitHub Pages or a local server (Live Preview / Live Server).",
+    "mdLoadError": "> Failed to load Markdown file: `{path}`"
+  },
+  "toast": {
+    "copied": "Copied to clipboard",
+    "codeCopied": "Code copied",
+    "copyFailed": "Copy failed"
+  },
+  "home": {
+    "sectionAria": "Home portfolio",
+    "sidebarAria": "Education and focus areas",
+    "profileLoading": "Loading profile...",
+    "experienceEyebrow": "EXPERIENCE",
+    "activitiesEyebrow": "ACTIVITIES & TRAINING",
+    "educationEyebrow": "EDUCATION",
+    "focusEyebrow": "FOCUS AREAS",
+    "focusHint": "Select tags to highlight matching experience and activities with a blue cosmic aura.",
+    "focusGroupAria": "Focus area tag filters",
+    "focusReset": "Reset",
+    "focusEmptyHtml": "Auto-collected from <code>tags</code> in experience and activities JSON.",
+    "focusStatus": "Selected: {tags} · Highlighted: Experience {exp} · Activities {act}",
+    "expEmptyHtml": "No experience entries found. Check <code>home/experience.json</code>.",
+    "actEmptyHtml": "No activity entries found. Check <code>home/activities.json</code>."
+  },
+  "projects": {
+    "sectionAria": "Projects and repositories",
+    "eyebrow": "PROJECTS & REPOSITORIES",
+    "title": "Project Archive",
+    "descHtml": "Managed via <code>projects/projects.json</code> and per-language <code>.md</code> files. Click any card to view details.",
+    "githubProfile": "GitHub Profile ↗",
+    "filterAria": "Project categories",
+    "searchPlaceholder": "Search projects or stack...",
+    "searchAria": "Search projects",
+    "empty": "No matching projects found.",
+    "detailHint": "Details →",
+    "detailAria": "View details for {title}",
+    "loadingDetail": "Loading details...",
+    "viewGithub": "View on GitHub ↗",
+    "loadErrorHtml": "Failed to load <code>projects/projects.json</code>. Please run on GitHub Pages or a local server (Live Preview / Live Server)."
+  },
+  "blog": {
+    "sectionAria": "Technical blog",
+    "eyebrow": "TECH BLOG · MARKDOWN LOADER",
+    "title": "Security Analysis & Tech Logs",
+    "descHtml": "Loads <code>posts/posts.json</code> and per-language <code>.md</code> files directly without Jekyll.",
+    "guideBtn": "Content Guide",
+    "previewBtn": "Test .md Preview",
+    "loading": "Loading...",
+    "connected": "Connected to posts/posts.json · {count} posts",
+    "loadFailedBadge": "Failed to load posts/posts.json · Server required",
+    "filterAria": "Blog categories",
+    "searchPlaceholder": "Search titles or tags...",
+    "searchAria": "Search blog posts",
+    "empty": "No matching posts found.",
+    "loadErrorHtml": "Failed to load <code>posts/posts.json</code>. Run on GitHub Pages or a local server (Live Preview / Live Server), or use the <strong>Test .md Preview</strong> button.",
+    "backToList": "← Back to list",
+    "tocAria": "Table of contents",
+    "tocHeading": "CONTENTS",
+    "tocEmpty": "No headings found.",
+    "localPreviewCategory": "Local Preview",
+    "mdNotFoundTitle": "Failed to load Markdown file.",
+    "mdNotFoundHint": "Please verify the path `{path}`."
+  },
+  "guide": {
+    "eyebrow": "STATIC I18N GUIDE",
+    "title": "Managing Multilingual JSON + .md Content",
+    "introHtml": "Place <code>.md</code> files under <code>ko/</code>, <code>en/</code>, and <code>ja/</code> inside Home, Projects, and Blog folders, then register entries in each <code>.json</code> index. Missing translations automatically fall back in <code>ko → en → ja</code> order.",
+    "treeLabel": "Folder Structure",
+    "exampleLabel": "posts/posts.json Example",
+    "note": "* Works on GitHub Pages and local servers such as VS Code Live Preview / Live Server."
+  },
+  "footer": {
+    "note": "Pure static HTML / CSS / Vanilla JS"
+  }
+}

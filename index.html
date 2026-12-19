@@ -6,7 +6,7 @@
   <title>00haymaker · Security Portfolio &amp; Blog</title>
   <meta name="description" content="고명진 (00haymaker)의 보안 포트폴리오, 프로젝트 아카이브 및 기술 블로그" />
 
-  <!-- Fonts: Pretendard & JetBrains Mono -->
+  <!-- Fonts: Pretendard & JetBrains Mono (Noto Sans JP loads dynamically on JA selection) -->
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -27,7 +27,7 @@
     <!-- Sticky Header -->
     <header class="site-header">
       <div class="header-inner">
-        <a href="#home" class="brand" aria-label="00haymaker 홈으로 이동">
+        <a href="#home" class="brand" data-i18n-aria-label="nav.brandAria" aria-label="00haymaker 홈으로 이동">
           <span class="brand-icon" aria-hidden="true">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
               <circle cx="12" cy="12" r="3" fill="#38bdf8" />
@@ -38,55 +38,44 @@
           <span class="brand-name">00haymaker</span>
         </a>
 
-        <nav class="nav-desktop" aria-label="주요 메뉴">
-          <a href="#home" class="nav-link is-active" data-nav="home">홈</a>
-          <a href="#projects" class="nav-link" data-nav="projects">프로젝트/레포지토리</a>
-          <a href="#blog" class="nav-link" data-nav="blog">블로그</a>
-        </nav>
+        <div class="header-right">
+          <nav class="nav-desktop" data-i18n-aria-label="nav.mainAria" aria-label="주요 메뉴">
+            <a href="#home" class="nav-link is-active" data-nav="home" data-i18n="nav.home">홈</a>
+            <a href="#projects" class="nav-link" data-nav="projects" data-i18n="nav.projects">프로젝트/레포지토리</a>
+            <a href="#blog" class="nav-link" data-nav="blog" data-i18n="nav.blog">블로그</a>
+          </nav>
 
-        <button class="menu-toggle" id="menuToggle" type="button" aria-label="메뉴 열기" aria-expanded="false">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <line x1="4" y1="7" x2="20" y2="7" />
-            <line x1="4" y1="12" x2="20" y2="12" />
-            <line x1="4" y1="17" x2="20" y2="17" />
-          </svg>
-        </button>
+          <div class="lang-switch" role="group" data-i18n-aria-label="nav.langAria" aria-label="언어 선택">
+            <button type="button" class="lang-btn is-active" data-lang-btn="ko" aria-pressed="true">KO</button>
+            <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+            <button type="button" class="lang-btn" data-lang-btn="ja" aria-pressed="false">JA</button>
+          </div>
+
+          <button class="menu-toggle" id="menuToggle" type="button" data-i18n-aria-label="nav.menuOpenAria" aria-label="메뉴 열기" aria-expanded="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
       </div>
     </header>
 
     <!-- Mobile Navigation Drawer -->
-    <nav class="nav-mobile" id="mobileNav" aria-label="모바일 메뉴">
-      <a href="#home" class="nav-link" data-nav="home">홈</a>
-      <a href="#projects" class="nav-link" data-nav="projects">프로젝트/레포지토리</a>
-      <a href="#blog" class="nav-link" data-nav="blog">블로그</a>
+    <nav class="nav-mobile" id="mobileNav" data-i18n-aria-label="nav.mobileAria" aria-label="모바일 메뉴">
+      <a href="#home" class="nav-link" data-nav="home" data-i18n="nav.home">홈</a>
+      <a href="#projects" class="nav-link" data-nav="projects" data-i18n="nav.projects">프로젝트/레포지토리</a>
+      <a href="#blog" class="nav-link" data-nav="blog" data-i18n="nav.blog">블로그</a>
     </nav>
 
     <!-- Main Content -->
     <main class="container">
       <!-- ==================== TAB 1: HOME ==================== -->
-      <section id="view-home" class="view-panel is-active" aria-label="홈 포트폴리오">
+      <section id="view-home" class="view-panel is-active" data-i18n-aria-label="home.sectionAria" aria-label="홈 포트폴리오">
         <!-- Top Full-Width Card: Career Summary -->
-        <article class="glass-card career-hero reveal">
-          <div class="role-badge">
-            <span class="dot" aria-hidden="true"></span>
-            <span>Technical Security Consulting Intern (예정)</span>
-          </div>
-          <h1 class="hero-heading">
-            고명진 <span class="handle">· 00haymaker</span>
-          </h1>
-          <p class="hero-summary">
-            취약점 분석 원리와 실제 시스템·네트워크 구조를 함께 이해하고, 보안 점검부터 자동화 도구 개발까지 이어가는 보안 엔지니어를 지향합니다. 6개월 기술보안 컨설팅 인턴십을 앞두고 있으며, Docker·Raspberry Pi 기반 로컬 실습 환경과 분석 문서화를 통해 실전 역량을 쌓고 있습니다.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="https://github.com/00haymaker" target="_blank" rel="noopener noreferrer">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .3.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
-              </svg>
-              GitHub (00haymaker)
-            </a>
-            <a class="btn" href="#projects">프로젝트 보기</a>
-            <a class="btn" href="#blog">블로그 보기</a>
-          </div>
+        <article class="glass-card career-hero reveal" id="profileHero">
+          <p class="data-loading" data-i18n="home.profileLoading">프로필을 불러오는 중...</p>
         </article>
 
         <!-- Below Career Summary: 7:3 Two-Column Grid -->
@@ -95,48 +84,33 @@
           <div class="home-left">
             <!-- Upper: Vertical Career Timeline -->
             <section class="glass-card panel-card reveal" aria-labelledby="heading-exp">
-              <h2 class="section-eyebrow" id="heading-exp">EXPERIENCE</h2>
+              <h2 class="section-eyebrow" id="heading-exp" data-i18n="home.experienceEyebrow">EXPERIENCE</h2>
               <div class="timeline" id="experienceTimeline"></div>
             </section>
 
             <!-- Lower: External Education & Activities -->
             <section class="glass-card panel-card reveal" aria-labelledby="heading-act">
-              <h2 class="section-eyebrow" id="heading-act">ACTIVITIES &amp; TRAINING</h2>
+              <h2 class="section-eyebrow" id="heading-act" data-i18n="home.activitiesEyebrow">ACTIVITIES &amp; TRAINING</h2>
               <div class="activity-list" id="activitiesList"></div>
             </section>
           </div>
 
           <!-- Right Column (3) — Sticky Sidebar -->
-          <aside class="home-right" aria-label="학력 및 관심 분야">
+          <aside class="home-right" data-i18n-aria-label="home.sidebarAria" aria-label="학력 및 관심 분야">
+            <!-- Education & Certifications -->
             <section class="glass-card sidebar-card reveal" aria-labelledby="heading-edu">
-              <h2 class="section-eyebrow" id="heading-edu">EDUCATION</h2>
-              <div class="edu-list">
-                <div class="edu-item">
-                  <span class="edu-school">중앙대학교 (Chung-Ang University)</span>
-                  <span class="edu-major">소프트웨어학부 (21학번)</span>
-                  <span class="edu-date">2028.02 졸업 예정</span>
-                </div>
-                <div class="edu-item">
-                  <span class="edu-school">해외 고등학교 졸업</span>
-                  <span class="edu-major">싱가포르</span>
-                </div>
-              </div>
-
-              <div class="sidebar-divider"></div>
-              <p class="cert-subtitle">자격 &amp; 어학</p>
-              <ul class="cert-list">
-                <li>TOEIC 865</li>
-                <li>정보보안기사 · 정보처리기사 1차 준비 중 (2027)</li>
-              </ul>
+              <h2 class="section-eyebrow" id="heading-edu" data-i18n="home.educationEyebrow">EDUCATION</h2>
+              <div id="educationContent"></div>
             </section>
 
+            <!-- Focus Areas (auto-extracted from experience.json & activities.json tags) -->
             <section class="glass-card sidebar-card reveal" aria-labelledby="heading-focus">
-              <h2 class="section-eyebrow" id="heading-focus">FOCUS AREAS</h2>
-              <p class="focus-hint">태그를 선택하면 관련 경력·활동이 푸른 아우라로 강조됩니다.</p>
-              <div class="focus-tags" id="focusTagsContainer" role="group" aria-label="관심 분야 태그 필터"></div>
+              <h2 class="section-eyebrow" id="heading-focus" data-i18n="home.focusEyebrow">FOCUS AREAS</h2>
+              <p class="focus-hint" data-i18n="home.focusHint">태그를 선택하면 관련 경력·활동이 푸른 아우라로 강조됩니다.</p>
+              <div class="focus-tags" id="focusTagsContainer" role="group" data-i18n-aria-label="home.focusGroupAria" aria-label="관심 분야 태그 필터"></div>
               <div class="focus-status" id="focusStatus" hidden>
                 <span class="focus-status-text" id="focusStatusText"></span>
-                <button type="button" class="focus-reset" id="focusResetBtn">초기화</button>
+                <button type="button" class="focus-reset" id="focusResetBtn" data-i18n="home.focusReset">초기화</button>
               </div>
             </section>
           </aside>
@@ -144,24 +118,24 @@
       </section>
 
       <!-- ==================== TAB 2: PROJECTS ==================== -->
-      <section id="view-projects" class="view-panel" aria-label="프로젝트 및 레포지토리">
+      <section id="view-projects" class="view-panel" data-i18n-aria-label="projects.sectionAria" aria-label="프로젝트 및 레포지토리">
         <div class="page-head">
           <div>
-            <h2 class="section-eyebrow">PROJECTS &amp; REPOSITORIES</h2>
-            <h1 class="section-title">프로젝트 아카이브</h1>
-            <p class="section-desc">보안 실습 환경, 자동화 도구, 운영 중인 봇/서비스를 카드 형태로 정리했습니다. 카드를 클릭하면 상세 구조를 볼 수 있습니다.</p>
+            <h2 class="section-eyebrow" data-i18n="projects.eyebrow">PROJECTS &amp; REPOSITORIES</h2>
+            <h1 class="section-title" data-i18n="projects.title">프로젝트 아카이브</h1>
+            <p class="section-desc" data-i18n-html="projects.descHtml"><code>projects/projects.json</code>과 언어별 <code>.md</code> 파일로 관리하는 프로젝트 목록입니다. 카드를 클릭하면 상세 내용을 볼 수 있습니다.</p>
           </div>
-          <a class="btn btn-sm" href="https://github.com/00haymaker" target="_blank" rel="noopener noreferrer">GitHub 프로필 ↗</a>
+          <a class="btn btn-sm" href="https://github.com/00haymaker" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubProfile">GitHub 프로필 ↗</a>
         </div>
 
         <div class="glass-card toolbar">
-          <div class="filter-pills" id="projectFilters" role="tablist" aria-label="프로젝트 카테고리"></div>
+          <div class="filter-pills" id="projectFilters" role="tablist" data-i18n-aria-label="projects.filterAria" aria-label="프로젝트 카테고리"></div>
           <div class="search-box">
             <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <circle cx="11" cy="11" r="7" />
               <line x1="20" y1="20" x2="16.5" y2="16.5" />
             </svg>
-            <input type="search" class="search-input" id="projectSearch" placeholder="프로젝트·스택 검색..." aria-label="프로젝트 검색" />
+            <input type="search" class="search-input" id="projectSearch" data-i18n-placeholder="projects.searchPlaceholder" data-i18n-aria-label="projects.searchAria" placeholder="프로젝트·스택 검색..." aria-label="프로젝트 검색" />
           </div>
         </div>
 
@@ -169,18 +143,18 @@
       </section>
 
       <!-- ==================== TAB 3: BLOG ==================== -->
-      <section id="view-blog" class="view-panel" aria-label="기술 블로그">
+      <section id="view-blog" class="view-panel" data-i18n-aria-label="blog.sectionAria" aria-label="기술 블로그">
         <!-- Blog List View -->
         <div id="blogListView">
           <div class="page-head">
             <div>
-              <h2 class="section-eyebrow">TECH BLOG · MARKDOWN LOADER</h2>
-              <h1 class="section-title">보안 분석 &amp; 기술 로그</h1>
-              <p class="section-desc">Jekyll 없이 <code>posts/posts.json</code>과 <code>.md</code> 파일을 직접 불러와 렌더링합니다.</p>
+              <h2 class="section-eyebrow" data-i18n="blog.eyebrow">TECH BLOG · MARKDOWN LOADER</h2>
+              <h1 class="section-title" data-i18n="blog.title">보안 분석 &amp; 기술 로그</h1>
+              <p class="section-desc" data-i18n-html="blog.descHtml">Jekyll 없이 <code>posts/posts.json</code>과 언어별 <code>.md</code> 파일을 직접 불러와 렌더링합니다.</p>
             </div>
             <div class="blog-actions">
-              <button type="button" class="btn btn-sm" id="uploadGuideBtn">글 업로드 방법</button>
-              <label class="btn btn-sm btn-primary" for="localMdInput" style="cursor:pointer;">
+              <button type="button" class="btn btn-sm" id="uploadGuideBtn" data-i18n="blog.guideBtn">콘텐츠 관리 방법</button>
+              <label class="btn btn-sm btn-primary" for="localMdInput" style="cursor:pointer;" data-i18n="blog.previewBtn">
                 .md 미리보기 테스트
               </label>
               <input type="file" id="localMdInput" accept=".md,text/markdown" hidden />
@@ -189,17 +163,17 @@
 
           <div class="mode-badge" id="blogModeBadge">
             <span class="dot" aria-hidden="true"></span>
-            <span id="blogModeText">로딩 중...</span>
+            <span id="blogModeText" data-i18n="blog.loading">로딩 중...</span>
           </div>
 
           <div class="glass-card toolbar">
-            <div class="filter-pills" id="blogFilters" role="tablist" aria-label="블로그 카테고리"></div>
+            <div class="filter-pills" id="blogFilters" role="tablist" data-i18n-aria-label="blog.filterAria" aria-label="블로그 카테고리"></div>
             <div class="search-box">
               <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <circle cx="11" cy="11" r="7" />
                 <line x1="20" y1="20" x2="16.5" y2="16.5" />
               </svg>
-              <input type="search" class="search-input" id="blogSearch" placeholder="제목·태그 검색..." aria-label="블로그 글 검색" />
+              <input type="search" class="search-input" id="blogSearch" data-i18n-placeholder="blog.searchPlaceholder" data-i18n-aria-label="blog.searchAria" placeholder="제목·태그 검색..." aria-label="블로그 글 검색" />
             </div>
           </div>
 
@@ -209,20 +183,21 @@
         <!-- Blog Reader View -->
         <div id="blogReaderView" hidden>
           <div style="margin-bottom:16px;">
-            <button type="button" class="btn btn-sm" id="backToBlogBtn">← 목록으로 돌아가기</button>
+            <button type="button" class="btn btn-sm" id="backToBlogBtn" data-i18n="blog.backToList">← 목록으로 돌아가기</button>
           </div>
           <div class="reader-shell">
             <article class="glass-card reader-article">
               <div class="reader-header">
                 <div class="post-meta-top" id="readerMeta"></div>
                 <h1 class="reader-title" id="readerTitle"></h1>
+                <div id="readerFallbackNotice"></div>
                 <div class="tag-row" id="readerTags"></div>
               </div>
               <div class="md-body" id="readerContent"></div>
             </article>
 
-            <aside class="glass-card toc-card" aria-label="목차">
-              <h2 class="section-eyebrow" style="margin-bottom:10px;">CONTENTS</h2>
+            <aside class="glass-card toc-card" data-i18n-aria-label="blog.tocAria" aria-label="목차">
+              <h2 class="section-eyebrow" style="margin-bottom:10px;" data-i18n="blog.tocHeading">CONTENTS</h2>
               <ul class="toc-list" id="readerToc"></ul>
             </aside>
           </div>
@@ -231,7 +206,7 @@
     </main>
 
     <footer class="site-footer">
-      © 2026 <a href="https://github.com/00haymaker" target="_blank" rel="noopener noreferrer">00haymaker</a> · Pure static HTML / CSS / Vanilla JS
+      © 2026 <a href="https://github.com/00haymaker" target="_blank" rel="noopener noreferrer">00haymaker</a> · <span data-i18n="footer.note">Pure static HTML / CSS / Vanilla JS</span>
     </footer>
   </div>
 
@@ -243,81 +218,84 @@
           <span class="proj-cat" id="projModalCat"></span>
           <h2 class="proj-title" id="projModalTitle" style="font-size:1.35rem; margin-top:4px;"></h2>
         </div>
-        <button type="button" class="modal-close" data-close-modal="projectModal" aria-label="닫기">×</button>
+        <button type="button" class="modal-close" data-close-modal="projectModal" data-i18n-aria-label="common.close" aria-label="닫기">×</button>
       </div>
-      <p id="projModalDesc" style="color:var(--text-secondary); margin:0 0 16px; font-size:0.94rem; line-height:1.72;"></p>
-      <p class="tl-sublabel"><span class="code-mark">&lt;/&gt;</span> 주요 구성 및 특징</p>
-      <ul class="tl-bullets" id="projModalBullets"></ul>
+      <div id="projModalFallbackNotice"></div>
+      <div class="md-body modal-md" id="projModalBody"></div>
       <div class="tag-row" id="projModalStack" style="margin-bottom:20px;"></div>
       <div style="display:flex; justify-content:flex-end; gap:10px;">
-        <button type="button" class="btn btn-sm" data-close-modal="projectModal">닫기</button>
-        <a class="btn btn-sm btn-primary" href="https://github.com/00haymaker" target="_blank" rel="noopener noreferrer">GitHub 프로필 ↗</a>
+        <button type="button" class="btn btn-sm" data-close-modal="projectModal" data-i18n="common.close">닫기</button>
+        <a class="btn btn-sm btn-primary" id="projModalRepoLink" href="https://github.com/00haymaker" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewGithub">GitHub 보기 ↗</a>
       </div>
     </div>
   </div>
 
-  <!-- Blog Upload Guide Modal -->
+  <!-- Content Management Guide Modal -->
   <div class="modal-backdrop" id="uploadGuideModal" role="dialog" aria-modal="true" aria-labelledby="uploadGuideTitle">
     <div class="modal-card">
       <div class="modal-head">
         <div>
-          <span class="proj-cat">STATIC BLOG GUIDE</span>
-          <h2 class="proj-title" id="uploadGuideTitle" style="font-size:1.3rem; margin-top:4px;">posts.json + .md 글 업로드 방법</h2>
+          <span class="proj-cat" data-i18n="guide.eyebrow">STATIC I18N GUIDE</span>
+          <h2 class="proj-title" id="uploadGuideTitle" style="font-size:1.3rem; margin-top:4px;" data-i18n="guide.title">다국어 JSON + .md 콘텐츠 관리 방법</h2>
         </div>
-        <button type="button" class="modal-close" data-close-modal="uploadGuideModal" aria-label="닫기">×</button>
+        <button type="button" class="modal-close" data-close-modal="uploadGuideModal" data-i18n-aria-label="common.close" aria-label="닫기">×</button>
       </div>
-      <p style="color:var(--text-secondary); font-size:0.92rem; margin:0 0 12px;">
-        GitHub Pages에 올릴 때 아래 폴더 구조를 유지하고, 새 글을 추가할 때마다 <code>posts/</code>에 마크다운 파일을 넣은 뒤 <code>posts/posts.json</code>에 한 줄만 추가하면 됩니다.
+      <p style="color:var(--text-secondary); font-size:0.92rem; margin:0 0 12px;" data-i18n-html="guide.introHtml">
+        홈 · 프로젝트 · 블로그 모두 <code>ko/</code>, <code>en/</code>, <code>ja/</code> 폴더에 <code>.md</code> 파일을 두고, 각 목록 <code>.json</code>에 항목을 추가하면 반영됩니다. 번역이 없는 항목은 자동으로 <code>ko → en → ja</code> 순으로 원문을 보여 줍니다.
       </p>
       <div class="code-block-wrap">
-        <div class="code-block-head"><span>폴더 구조</span></div>
+        <div class="code-block-head"><span data-i18n="guide.treeLabel">폴더 구조</span></div>
         <pre><code>00haymaker.github.io/
 ├── .nojekyll
 ├── index.html
-├── css/
-│   ├── base.css
-│   ├── home.css
-│   ├── projects.css
-│   └── blog.css
-├── js/
-│   ├── data.js
-│   ├── stars.js
-│   ├── blog.js
-│   └── app.js
+├── i18n/           # ko.json, en.json, ja.json (UI text)
+├── css/            # base, home, projects, blog
+├── js/             # i18n, markdown, stars, home, projects, blog, app
+├── home/
+│   ├── profile.json, education.json, tags.json
+│   ├── experience.json, activities.json
+│   ├── ko/ en/ ja/              # profile.md
+│   ├── experience/{ko,en,ja}/   # *.md
+│   └── activities/{ko,en,ja}/   # *.md
+├── projects/
+│   ├── projects.json
+│   └── {ko,en,ja}/              # *.md
 └── posts/
     ├── posts.json
-    ├── docker-pentest-lab-setup.md
-    ├── cve-analysis-template.md
-    ├── static-blog-posts-json.md
-    └── new-post-slug.md</code></pre>
+    └── {ko,en,ja}/              # *.md</code></pre>
       </div>
       <div class="code-block-wrap">
-        <div class="code-block-head"><span>posts/posts.json 예시</span></div>
-        <pre><code>[
-  {
-    "slug": "new-post-slug",
-    "title": "새 글 제목",
-    "date": "2026-12-20",
-    "category": "CVE / Issue",
-    "tags": ["보안", "CVE"],
-    "excerpt": "목록에 보일 한 줄 요약입니다.",
-    "file": "new-post-slug.md"
-  }
-]</code></pre>
+        <div class="code-block-head"><span data-i18n="guide.exampleLabel">posts/posts.json 추가 예시</span></div>
+        <pre><code>{
+  "slug": "new-post-slug",
+  "title": { "ko": "새 글 제목", "en": "New Post Title", "ja": "新しい記事" },
+  "date": "2026-12-20",
+  "categoryKey": "cve-issue",
+  "category": { "ko": "CVE / Issue", "en": "CVE / Issue", "ja": "CVE / 脆弱性" },
+  "tags": { "ko": ["보안", "CVE"], "en": ["Security", "CVE"], "ja": ["セキュリティ", "CVE"] },
+  "excerpt": { "ko": "한 줄 요약", "en": "Short summary", "ja": "短い概要" },
+  "file": "new-post-slug.md"
+}</code></pre>
       </div>
+      <p style="color:var(--text-muted); font-size:0.83rem; margin:0 0 16px;" data-i18n="guide.note">
+        * GitHub Pages 배포 환경 및 VS Code Live Preview / Live Server에서 정상 동작합니다.
+      </p>
       <div style="display:flex; justify-content:flex-end;">
-        <button type="button" class="btn btn-sm btn-primary" data-close-modal="uploadGuideModal">확인</button>
+        <button type="button" class="btn btn-sm btn-primary" data-close-modal="uploadGuideModal" data-i18n="common.confirm">확인</button>
       </div>
     </div>
   </div>
 
   <!-- Back to top & Toast -->
-  <button type="button" id="back-to-top" aria-label="맨 위로 이동">↑</button>
+  <button type="button" id="back-to-top" data-i18n-aria-label="common.backToTopAria" aria-label="맨 위로 이동">↑</button>
   <div id="toast" role="status" aria-live="polite"></div>
 
-  <!-- Separated Scripts (load order preserved) -->
-  <script src="./js/data.js"></script>
+  <!-- Separated Scripts -->
+  <script src="./js/i18n.js"></script>
+  <script src="./js/markdown.js"></script>
   <script src="./js/stars.js"></script>
+  <script src="./js/home.js"></script>
+  <script src="./js/projects.js"></script>
   <script src="./js/blog.js"></script>
   <script src="./js/app.js"></script>
 </body>

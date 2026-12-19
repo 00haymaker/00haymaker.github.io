@@ -1,0 +1,74 @@
+[
+  {
+    "title": {
+      "ko": "KISIA 악성코드 분석 트랙 교육 과정",
+      "en": "KISIA Malware Analysis Track",
+      "ja": "KISIA マルウェア解析トラック課程"
+    },
+    "meta": {
+      "ko": "수료 · 2026.12",
+      "en": "Completed · Dec 2026",
+      "ja": "修了 · 2026年12月"
+    },
+    "tags": [
+      "security",
+      "malware",
+      "reversing"
+    ],
+    "file": "kisia-malware.md"
+  },
+  {
+    "title": {
+      "ko": "2026 GMDSOFT 채용연계형 CTF",
+      "en": "2026 GMDSOFT Recruiting CTF",
+      "ja": "2026 GMDSOFT 採用連携型 CTF"
+    },
+    "meta": {
+      "ko": "참가 · 2026",
+      "en": "Participant · 2026",
+      "ja": "参加 · 2026"
+    },
+    "tags": [
+      "security",
+      "pentest",
+      "reversing"
+    ],
+    "file": "gmdsoft-ctf.md"
+  },
+  {
+    "title": {
+      "ko": "PortSwigger Web Security Academy & 드림핵 워게임",
+      "en": "PortSwigger Web Security Academy & Dreamhack Wargames",
+      "ja": "PortSwigger Web Security Academy & Dreamhack ウォーゲーム"
+    },
+    "meta": {
+      "ko": "상시 학습",
+      "en": "Ongoing Practice",
+      "ja": "継続学習"
+    },
+    "tags": [
+      "security",
+      "pentest",
+      "web-security",
+      "reversing"
+    ],
+    "file": "portswigger-dreamhack.md"
+  },
+  {
+    "title": {
+      "ko": "공주대학교 정보보호영재교육원 중등심화 과정",
+      "en": "Kongju National Univ. Gifted Institute in Information Security (Advanced)",
+      "ja": "公州大学校 情報保護英才教育院 中等深化課程"
+    },
+    "meta": {
+      "ko": "수료 · 2015",
+      "en": "Completed · 2015",
+      "ja": "修了 · 2015"
+    },
+    "tags": [
+      "security",
+      "network"
+    ],
+    "file": "kongju-gifted.md"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "security": {
+    "ko": "보안",
+    "en": "Security",
+    "ja": "セキュリティ"
+  },
+  "pentest": {
+    "ko": "모의해킹",
+    "en": "Penetration Testing",
+    "ja": "ペネトレーションテスト"
+  },
+  "vuln-analysis": {
+    "ko": "취약점 분석",
+    "en": "Vulnerability Analysis",
+    "ja": "脆弱性分析"
+  },
+  "consulting": {
+    "ko": "보안 컨설팅",
+    "en": "Security Consulting",
+    "ja": "セキュリティコンサルティング"
+  },
+  "web-security": {
+    "ko": "웹 보안",
+    "en": "Web Security",
+    "ja": "Webセキュリティ"
+  },
+  "reversing": {
+    "ko": "리버스 엔지니어링",
+    "en": "Reverse Engineering",
+    "ja": "リバースエンジニアリング"
+  },
+  "malware": {
+    "ko": "악성코드 분석",
+    "en": "Malware Analysis",
+    "ja": "マルウェア解析"
+  },
+  "sec-dev": {
+    "ko": "보안 개발",
+    "en": "Security Development",
+    "ja": "セキュリティ開発"
+  },
+  "network": {
+    "ko": "네트워크",
+    "en": "Network",
+    "ja": "ネットワーク"
+  },
+  "infra": {
+    "ko": "인프라",
+    "en": "Infrastructure",
+    "ja": "インフラ"
+  }
+}

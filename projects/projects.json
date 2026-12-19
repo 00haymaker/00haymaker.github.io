@@ -1,0 +1,187 @@
+[
+  {
+    "id": "local-pentest-lab",
+    "title": {
+      "ko": "Local Pentest Lab",
+      "en": "Local Pentest Lab",
+      "ja": "Local Pentest Lab"
+    },
+    "categoryKey": "security-lab",
+    "category": {
+      "ko": "보안·실습",
+      "en": "Security Lab",
+      "ja": "セキュリティ検証"
+    },
+    "status": {
+      "ko": "구축 중",
+      "en": "Building",
+      "ja": "構築中"
+    },
+    "summary": {
+      "ko": "Docker Desktop(Nginx·App·DB)와 Raspberry Pi 5(Kali Linux)로 구성한 로컬 격리 취약점 진단 실습 환경.",
+      "en": "Isolated local vulnerability assessment lab built with Docker Desktop (Nginx, App, DB) and Raspberry Pi 5 (Kali Linux).",
+      "ja": "Docker Desktop（Nginx・App・DB）と Raspberry Pi 5（Kali Linux）で構成したローカル隔離型の脆弱性診断検証環境。"
+    },
+    "stack": [
+      "Docker",
+      "Nginx",
+      "Kali Linux",
+      "Bash"
+    ],
+    "repoUrl": "https://github.com/00haymaker",
+    "file": "local-pentest-lab.md"
+  },
+  {
+    "id": "rpi5-cyberdeck",
+    "title": {
+      "ko": "Raspberry Pi 5 Cyberdeck",
+      "en": "Raspberry Pi 5 Cyberdeck",
+      "ja": "Raspberry Pi 5 Cyberdeck"
+    },
+    "categoryKey": "security-lab",
+    "category": {
+      "ko": "보안·실습",
+      "en": "Security Lab",
+      "ja": "セキュリティ検証"
+    },
+    "status": {
+      "ko": "진행 중",
+      "en": "In Progress",
+      "ja": "進行中"
+    },
+    "summary": {
+      "ko": "7인치 터치스크린, 소형 키보드, 커스텀 3D 프린팅 케이스를 결합한 휴대용 Kali Linux 보안 실습 기기.",
+      "en": "Portable Kali Linux lab unit combining a 7-inch touchscreen, compact keyboard, and custom 3D-printed enclosure.",
+      "ja": "7インチタッチパネル、小型キーボード、カスタム3Dプリント筐体を組み合わせた携帯型 Kali Linux 検証端末。"
+    },
+    "stack": [
+      "Raspberry Pi 5",
+      "NVMe HAT",
+      "Kali Linux",
+      "SSH"
+    ],
+    "repoUrl": "https://github.com/00haymaker",
+    "file": "rpi5-cyberdeck.md"
+  },
+  {
+    "id": "modular-ai-assistant",
+    "title": {
+      "ko": "Modular Desktop AI Assistant",
+      "en": "Modular Desktop AI Assistant",
+      "ja": "Modular Desktop AI Assistant"
+    },
+    "categoryKey": "tools-automation",
+    "category": {
+      "ko": "도구·자동화",
+      "en": "Tools & Automation",
+      "ja": "ツール・自動化"
+    },
+    "status": {
+      "ko": "개발 중",
+      "en": "In Dev",
+      "ja": "開発中"
+    },
+    "summary": {
+      "ko": "투명 캐릭터 오버레이(CharacterOverlay), 중앙 Orchestrator, kiwipiepy 로컬 라우터, LLMGateway 구조의 Python 데스크톱 어시스턴트.",
+      "en": "Modular Python desktop assistant with CharacterOverlay, central Orchestrator, kiwipiepy local router, and LLMGateway.",
+      "ja": "透過オーバーレイ（CharacterOverlay）、Orchestrator、kiwipiepy ローカルルーター、LLMGateway に分離した Python デスクトップアシスタント。"
+    },
+    "stack": [
+      "Python",
+      "kiwipiepy",
+      "Gemini API"
+    ],
+    "repoUrl": "https://github.com/00haymaker",
+    "file": "modular-ai-assistant.md"
+  },
+  {
+    "id": "gi-artifact-optimizer",
+    "title": {
+      "ko": "GI-Artifact-Optimizer",
+      "en": "GI-Artifact-Optimizer",
+      "ja": "GI-Artifact-Optimizer"
+    },
+    "categoryKey": "tools-automation",
+    "category": {
+      "ko": "도구·자동화",
+      "en": "Tools & Automation",
+      "ja": "ツール・自動化"
+    },
+    "status": {
+      "ko": "리팩토링",
+      "en": "Refactoring",
+      "ja": "リファクタ中"
+    },
+    "summary": {
+      "ko": "데이터·엔진 분리 아키텍처로 설계 중인 성유물 조합 및 데미지 계산 최적화 도구.",
+      "en": "Artifact combination and damage calculation optimizer refactored with decoupled data and engine layers.",
+      "ja": "データ層と計算エンジンを分離した構成でリファクタリング中の聖遺物組み合わせ・ダメージ計算ツール。"
+    },
+    "stack": [
+      "Python",
+      "SQLite"
+    ],
+    "repoUrl": "https://github.com/00haymaker",
+    "file": "gi-artifact-optimizer.md"
+  },
+  {
+    "id": "auto-chart-merger",
+    "title": {
+      "ko": "Auto_Chart_Merger_v1.0",
+      "en": "Auto_Chart_Merger_v1.0",
+      "ja": "Auto_Chart_Merger_v1.0"
+    },
+    "categoryKey": "tools-automation",
+    "category": {
+      "ko": "도구·자동화",
+      "en": "Tools & Automation",
+      "ja": "ツール・自動化"
+    },
+    "status": {
+      "ko": "완료",
+      "en": "Completed",
+      "ja": "完了"
+    },
+    "summary": {
+      "ko": "100개 이상의 실험 데이터 스프레드시트 차트를 일괄 병합하는 Excel VBA 자동화 도구.",
+      "en": "Excel VBA batch automation tool that merges experimental data charts across 100+ spreadsheets.",
+      "ja": "100件以上の実験データスプレッドシートのグラフを一括統合する Excel VBA 自動化ツール。"
+    },
+    "stack": [
+      "Excel VBA"
+    ],
+    "repoUrl": "https://github.com/00haymaker",
+    "file": "auto-chart-merger.md"
+  },
+  {
+    "id": "discord-point-bot",
+    "title": {
+      "ko": "Discord Point Management Bot",
+      "en": "Discord Point Management Bot",
+      "ja": "Discord Point Management Bot"
+    },
+    "categoryKey": "bots-services",
+    "category": {
+      "ko": "봇·서비스",
+      "en": "Bots & Services",
+      "ja": "ボット・サービス"
+    },
+    "status": {
+      "ko": "운영",
+      "en": "Live",
+      "ja": "運用中"
+    },
+    "summary": {
+      "ko": "실사용 커뮤니티 서버의 포인트·활동을 관리하는 Node.js·SQLite 기반 디스코드 봇.",
+      "en": "Node.js and SQLite Discord bot managing points and member activity on a live community server.",
+      "ja": "実運用コミュニティサーバーのポイント・活動を管理する Node.js / SQLite 製 Discord ボット。"
+    },
+    "stack": [
+      "Node.js",
+      "Discord.js",
+      "SQLite"
+    ],
+    "repoUrl": "https://github.com/00haymaker",
+    "file": "discord-point-bot.md"
+  }
+]

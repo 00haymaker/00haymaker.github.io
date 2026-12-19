@@ -1,0 +1,47 @@
+{
+  "badge": {
+    "ko": "Technical Security Consulting Intern (예정)",
+    "en": "Technical Security Consulting Intern (Incoming)",
+    "ja": "Technical Security Consulting Intern（参加予定）"
+  },
+  "name": {
+    "ko": "고명진",
+    "en": "Myeongjin Go",
+    "ja": "コ・ミョンジン"
+  },
+  "handle": "00haymaker",
+  "bioFile": "profile.md",
+  "actions": [
+    {
+      "label": {
+        "ko": "GitHub (00haymaker)",
+        "en": "GitHub (00haymaker)",
+        "ja": "GitHub (00haymaker)"
+      },
+      "href": "https://github.com/00haymaker",
+      "variant": "primary",
+      "external": true,
+      "icon": "github"
+    },
+    {
+      "label": {
+        "ko": "프로젝트 보기",
+        "en": "View Projects",
+        "ja": "プロジェクトを見る"
+      },
+      "href": "#projects",
+      "variant": "default",
+      "external": false
+    },
+    {
+      "label": {
+        "ko": "블로그 보기",
+        "en": "Read Blog",
+        "ja": "ブログを見る"
+      },
+      "href": "#blog",
+      "variant": "default",
+      "external": false
+    }
+  ]
+}

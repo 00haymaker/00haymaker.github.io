@@ -1,0 +1,102 @@
+{
+  "langName": {
+    "ko": "韓国語",
+    "en": "英語",
+    "ja": "日本語"
+  },
+  "meta": {
+    "title": "00haymaker · Security Portfolio & Blog",
+    "description": "コ・ミョンジン (00haymaker) のセキュリティポートフォリオ、プロジェクト一覧、技術ブログ"
+  },
+  "nav": {
+    "brandAria": "00haymaker ホームへ移動",
+    "mainAria": "メインメニュー",
+    "mobileAria": "モバイルメニュー",
+    "langAria": "言語切り替え",
+    "menuOpenAria": "メニューを開く",
+    "home": "ホーム",
+    "projects": "プロジェクト",
+    "blog": "ブログ"
+  },
+  "common": {
+    "all": "すべて",
+    "close": "閉じる",
+    "confirm": "確認",
+    "copyCode": "Copy",
+    "backToTopAria": "ページ上部へ戻る",
+    "fallbackNotice": "翻訳準備中 · {lang}の原文を表示中",
+    "loadErrorHtml": "<code>{path}</code> を読み込めませんでした。GitHub Pages またはローカルサーバー (Live Preview / Live Server) 環境で開いてください。",
+    "mdLoadError": "> Markdown ファイルを読み込めませんでした: `{path}`"
+  },
+  "toast": {
+    "copied": "コピーしました",
+    "codeCopied": "コードをコピーしました",
+    "copyFailed": "コピーに失敗しました"
+  },
+  "home": {
+    "sectionAria": "ホームポートフォリオ",
+    "sidebarAria": "学歴および注力分野",
+    "profileLoading": "プロフィールを読み込み中...",
+    "experienceEyebrow": "EXPERIENCE",
+    "activitiesEyebrow": "ACTIVITIES & TRAINING",
+    "educationEyebrow": "EDUCATION",
+    "focusEyebrow": "FOCUS AREAS",
+    "focusHint": "タグを選択すると、該当する経歴・活動が青いオーラで強調表示されます。",
+    "focusGroupAria": "注力分野タグフィルター",
+    "focusReset": "リセット",
+    "focusEmptyHtml": "経歴・活動 JSON の <code>tags</code> から自動収集されます。",
+    "focusStatus": "選択中: {tags} · 強調表示: 経歴 {exp} · 活動 {act}",
+    "expEmptyHtml": "経歴データがありません。<code>home/experience.json</code> を確認してください。",
+    "actEmptyHtml": "活動データがありません。<code>home/activities.json</code> を確認してください。"
+  },
+  "projects": {
+    "sectionAria": "プロジェクトとリポジトリ",
+    "eyebrow": "PROJECTS & REPOSITORIES",
+    "title": "プロジェクト一覧",
+    "descHtml": "<code>projects/projects.json</code> と言語別 <code>.md</code> ファイルで管理しています。カードをクリックすると詳細を確認できます。",
+    "githubProfile": "GitHub プロフィール ↗",
+    "filterAria": "プロジェクトカテゴリ",
+    "searchPlaceholder": "プロジェクト・技術を検索...",
+    "searchAria": "プロジェクトを検索",
+    "empty": "条件に一致するプロジェクトがありません。",
+    "detailHint": "詳細 →",
+    "detailAria": "{title} の詳細を表示",
+    "loadingDetail": "詳細を読み込み中...",
+    "viewGithub": "GitHub を開く ↗",
+    "loadErrorHtml": "<code>projects/projects.json</code> を読み込めませんでした。GitHub Pages またはローカルサーバー (Live Preview / Live Server) 環境で開いてください。"
+  },
+  "blog": {
+    "sectionAria": "技術ブログ",
+    "eyebrow": "TECH BLOG · MARKDOWN LOADER",
+    "title": "セキュリティ分析・技術ログ",
+    "descHtml": "Jekyll を使わず <code>posts/posts.json</code> と言語別 <code>.md</code> ファイルを直接読み込んで表示します。",
+    "guideBtn": "コンテンツ管理方法",
+    "previewBtn": ".md プレビュー",
+    "loading": "読み込み中...",
+    "connected": "posts/posts.json 連携済み · 全 {count} 件",
+    "loadFailedBadge": "posts/posts.json 読み込み失敗 · サーバー環境が必要",
+    "filterAria": "ブログカテゴリ",
+    "searchPlaceholder": "タイトル・タグを検索...",
+    "searchAria": "ブログ記事を検索",
+    "empty": "条件に一致する記事がありません。",
+    "loadErrorHtml": "<code>posts/posts.json</code> を読み込めませんでした。GitHub Pages またはローカルサーバー環境で開くか、右上の <strong>.md プレビュー</strong> ボタンを利用してください。",
+    "backToList": "← 一覧へ戻る",
+    "tocAria": "目次",
+    "tocHeading": "CONTENTS",
+    "tocEmpty": "見出しがありません。",
+    "localPreviewCategory": "ローカルプレビュー",
+    "mdNotFoundTitle": "Markdown ファイルを読み込めませんでした。",
+    "mdNotFoundHint": "`{path}` のパスを確認してください。"
+  },
+  "guide": {
+    "eyebrow": "STATIC I18N GUIDE",
+    "title": "多言語 JSON + .md 管理方法",
+    "introHtml": "ホーム・プロジェクト・ブログの <code>ko/</code>、<code>en/</code>、<code>ja/</code> フォルダに <code>.md</code> ファイルを配置し、各一覧 <code>.json</code> に項目を追加すると反映されます。未翻訳の項目は自動的に <code>ko → en → ja</code> の順で原文が表示されます。",
+    "treeLabel": "フォルダ構成",
+    "exampleLabel": "posts/posts.json 追加例",
+    "note": "* GitHub Pages および VS Code Live Preview / Live Server 環境で動作します。"
+  },
+  "footer": {
+    "note": "Pure static HTML / CSS / Vanilla JS"
+  }
+}
