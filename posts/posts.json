@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "docker-pentest-lab-setup",
+    "title": "[샘플] Docker와 Raspberry Pi 5로 로컬 취약점 실습 환경 설계하기",
+    "date": "2026-12-18",
+    "category": "실습·트러블슈팅",
+    "tags": [
+      "Docker",
+      "Kali Linux",
+      "실습 환경"
+    ],
+    "excerpt": "외부 영향 없이 안전하게 웹·인프라 취약점을 재현하고 패치 전후 차이를 비교하기 위한 로컬 격리 랩 구성 기록입니다.",
+    "file": "docker-pentest-lab-setup.md"
+  },
+  {
+    "slug": "cve-analysis-template",
+    "title": "[샘플] 보안 이슈(CVE) 분석 글 템플릿: 성립 조건부터 패치 검증까지",
+    "date": "2026-12-12",
+    "category": "CVE / Issue",
+    "tags": [
+      "CVE",
+      "취약점 분석",
+      "문서화"
+    ],
+    "excerpt": "단순 뉴스 요약을 넘어 성립 조건, 실제 위험도, 격리 환경 재현, 대응 우선순위를 정리하기 위한 분석 글 구조입니다.",
+    "file": "cve-analysis-template.md"
+  },
+  {
+    "slug": "static-blog-posts-json",
+    "title": "[샘플] Jekyll 없이 순수 HTML·CSS·JS와 posts.json으로 글 올리기",
+    "date": "2026-12-05",
+    "category": "개발 로그",
+    "tags": [
+      "HTML",
+      "JavaScript",
+      "GitHub Pages"
+    ],
+    "excerpt": "정적 사이트에서 마크다운 파일을 자동으로 불러와 목차(TOC)와 코드 복사 버튼까지 지원하는 구조를 설명합니다.",
+    "file": "static-blog-posts-json.md"
+  }
+]
