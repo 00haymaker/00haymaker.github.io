@@ -7,19 +7,19 @@
         "ja": "中央大学校（韓国・CAU）"
       },
       "major": {
-        "ko": "소프트웨어학부 (21학번)",
-        "en": "Department of Software (Class of '21)",
+        "ko": "소프트웨어학부",
+        "en": "B.S. in Computer Science & Engineering",
         "ja": "ソフトウェア学部（21年度入学）"
       },
       "date": {
-        "ko": "2028.02 졸업 예정",
-        "en": "Expected Graduation: Feb 2028",
-        "ja": "2028年2月 卒業予定"
+        "ko": "2021.03 ~ 2028.02",
+        "en": "2021.03 ~ 2028.02",
+        "ja": "2021.03 ~ 2028.02"
       }
     },
     {
       "school": {
-        "ko": "해외 고등학교 졸업",
+        "ko": "고등학교 졸업",
         "en": "High School Diploma (Overseas)",
         "ja": "海外高校卒業"
       },

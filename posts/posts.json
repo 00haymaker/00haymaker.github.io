@@ -38,44 +38,6 @@
     "file": "docker-pentest-lab-setup.md"
   },
   {
-    "slug": "cve-analysis-template",
-    "title": {
-      "ko": "[샘플] 보안 이슈(CVE) 분석 글 템플릿: 성립 조건부터 패치 검증까지",
-      "en": "[Sample] CVE / Security Issue Analysis Template: From Preconditions to Patch Verification",
-      "ja": "[サンプル] 脆弱性（CVE）分析テンプレート：成立条件からパッチ検証まで"
-    },
-    "date": "2026-12-12",
-    "categoryKey": "cve-issue",
-    "category": {
-      "ko": "CVE / Issue",
-      "en": "CVE / Issue",
-      "ja": "CVE / 脆弱性"
-    },
-    "tags": {
-      "ko": [
-        "CVE",
-        "취약점 분석",
-        "문서화"
-      ],
-      "en": [
-        "CVE",
-        "Vulnerability Analysis",
-        "Documentation"
-      ],
-      "ja": [
-        "CVE",
-        "脆弱性分析",
-        "ドキュメント化"
-      ]
-    },
-    "excerpt": {
-      "ko": "단순 뉴스 요약을 넘어 성립 조건, 실제 위험도, 격리 환경 재현, 대응 우선순위를 정리하기 위한 분석 글 구조입니다.",
-      "en": "A structured write-up template covering preconditions, practical risk, isolated reproduction, and remediation priority.",
-      "ja": "単なるニュース要約ではなく、成立条件・実リスク・隔離環境での再現・対応優先度を整理するための分析記事テンプレートです。"
-    },
-    "file": "cve-analysis-template.md"
-  },
-  {
     "slug": "static-blog-posts-json",
     "title": {
       "ko": "[샘플] Jekyll 없이 다국어 정적 사이트(JSON + ko/en/ja .md) 운영하기",
